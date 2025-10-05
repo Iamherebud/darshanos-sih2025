@@ -1,0 +1,3 @@
+sensors/venv/
+**/__pycache__/
+sensors/outputs/zone_state.json
