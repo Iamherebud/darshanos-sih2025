@@ -40,9 +40,10 @@ zones = {
 # SURGE_FACTOR   -> how intense the surge is (multiplies base count)
 SURGE_ON       = True
 SURGE_ZONES    = {"EAST_GATE", "MAIN_QUEUE"}
-SURGE_MINUTE   = 30
-SURGE_DURATION = 10
-SURGE_FACTOR   = 1.8
+SURGE_MINUTE   = 0          # start now
+SURGE_DURATION = 5          # minutes
+SURGE_FACTOR   = 2.5
+
 
 # Record the script start time so we can calculate runtime later
 START_TS = datetime.now()
