@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-10-05T11:23:08.578820",
+    "zone_id": "EAST_GATE",
+    "count": 241,
+    "state": "GREEN"
+  },
+  {
+    "timestamp": "2025-10-05T11:23:08.578820",
+    "zone_id": "MAIN_QUEUE",
+    "count": 262,
+    "state": "GREEN"
+  },
+  {
+    "timestamp": "2025-10-05T11:23:08.578820",
+    "zone_id": "SANCTUM",
+    "count": 934,
+    "state": "RED"
+  }
+]
